@@ -41,3 +41,5 @@ declare const enum RemoteId {
 On the typescript side, you will still identify it via `RemoteId.RemoteName`, however when in Lua it will show the generated id.
 
 E.g. `RemoteId.GetPlayerInventory` will become `"1e87d27f-3660-495e-a880-a2a4c87361a4"`
+
+A possible thing you could do with this, is generate these ids at compile time so that each compile, the remote ids are unique. This has an upside of throwing off exploiters.
