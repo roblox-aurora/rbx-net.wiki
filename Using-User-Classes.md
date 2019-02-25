@@ -105,7 +105,8 @@ Deserialization is also pretty straightforward. Just do the reverse, but instead
     public static deserialize(person: ISerializedPerson): Person {
         return new Person(person.name, person.age);
     }
-}```
+}
+```
 
 Then:
 ```
