@@ -43,3 +43,21 @@ will transpile to
 ```lua
 local exampleValue = 1
 ```
+
+---
+
+## Friendly Values
+If you want the values of your enum to be more friendly for debugging, you can assign them to strings:
+```ts
+const enum MyEnum {
+    ValueA = "ValueA",
+    ValueB = "ValueB",
+}
+
+const exampleValue = MyEnum.ValueA;
+```
+
+will transpile to
+```lua
+local exampleValue = "ValueA"
+```
