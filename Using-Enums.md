@@ -8,6 +8,8 @@ enum MyEnum {
     ValueA,
     ValueB,
 }
+
+const exampleValue = MyEnum.ValueA;
 ```
 
 to
@@ -18,6 +20,8 @@ MyEnum.ValueA = 1
 MyEnum[1] = "ValueA"
 MyEnum.ValueB = 2
 MyEnum[2] = "ValueB"
+
+local exampleValue = MyEnum.ValueA
 ```
 
 # Resolving the Mixed table issue
