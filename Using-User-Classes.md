@@ -79,7 +79,8 @@ addPerson.SendToServer(serializedJohnDoe);
 ## The Deserialize method
 Deserialization is also pretty straightforward. Just do the reverse, but instead of being a method, it's a static method.
 
-```class Person {
+```ts
+class Person {
     private name: string;
     private age: number;
     constructor(name: string, age: number) {
@@ -109,7 +110,7 @@ Deserialization is also pretty straightforward. Just do the reverse, but instead
 ```
 
 Then:
-```
+```ts
 addPerson.Callback = (player: Player, person: ISerializedPerson) {
     const johnDoeFromPlayer = Person.deserialize(person);
     print(johnDoeFromPlayer.getName(), "is", johnDoeFromPlayer.getAge(), "years old");
