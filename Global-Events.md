@@ -16,7 +16,7 @@ globalEvent.SendToAllServers("Hello, World!");
 
 Then on all servers, you can do:
 ```ts
-const globalEvent = Net.GlobalEvent("MyGlobalEvent"));
+const globalEvent = new Net.GlobalEvent("MyGlobalEvent"));
 globalEvent.Connect(message => print(message));
 ```
 
