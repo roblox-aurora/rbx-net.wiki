@@ -1,6 +1,6 @@
 * [Overview](https://github.com/roblox-aurora/rbx-net/wiki/README_Documentation)
 * [Events](https://github.com/roblox-aurora/rbx-net/wiki/Events)
-* [Functions]https://github.com/roblox-aurora/rbx-net/wiki/Functions)
+* [Functions](https://github.com/roblox-aurora/rbx-net/wiki/Functions)
 * Serialization
   * [Using Enums](https://github.com/roblox-aurora/rbx-net/wiki/Using-Enums)
   * [Using User Classes](https://github.com/roblox-aurora/rbx-net/wiki/Using-User-Classes)
