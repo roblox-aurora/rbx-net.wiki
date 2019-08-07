@@ -130,21 +130,7 @@ let getFunctionThree = new Net.ServerFunction("NameOfFunction");
 
 ## Calling
 ### server-side
-Do not use server-side requests for data-sensitive things like getting inventory information etc. **Clients should not be trusted!**
-
-Due to the nature of how unsafe it is to call a client from the server (due to the possibility of them disconnecting), the only method available is a async Promise method.
-
-```ts
-import Net from 'rbx-net';
-let nameOfFunction = Net.GetServerFunction("NameOfFunction");
-
-
-let result = nameOfFunction.CallPlayerAsync(player, "Hello, World!").then( (...response : any[]) => void {
-    print(...reponse); // will print what the client sends back to the server. :-)
-}, err => {
-    // handle any errors from not being able to recieve messages from the client. :-)
-})
-```
+_This is no longer possible. See https://github.com/roblox-aurora/rbx-net/issues/13_
 
 
 ### client-side
