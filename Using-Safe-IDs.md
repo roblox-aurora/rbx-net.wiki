@@ -33,10 +33,11 @@ Using this trick, you can also obfuscate the remote names by setting the value o
 # Obfuscating the Id
 I recommend doing https://www.guidgenerator.com/ - grabing GUIDs for each remote. 
 ```ts
-declare const enum RemoteId {
+const enum RemoteId {
 	GetPlayerInventory = "1e87d27f-3660-495e-a880-a2a4c87361a4",
 	OnPlayerInventoryUpdated = "164c9ba6-df3c-43db-b90d-6038bb192fa1",
 }
+export default RemoteId;
 ```
 
 On the typescript side, you will still identify it via `RemoteId.RemoteName`, however when in Lua it will show the generated id.
