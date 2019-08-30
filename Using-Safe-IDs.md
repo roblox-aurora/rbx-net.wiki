@@ -1,11 +1,12 @@
 One of the drawbacks of using an Id-based system is that you can run into an issue of accidentally having typos when getting an event/function or creating it.
 
-It's a simple fix with typescript, you can create a `remoteids.d.ts` file with the following:
+It's a simple fix with typescript, you can create a `remoteids.ts` file with the following:
 ```ts
-declare const enum RemoteId {
+const enum RemoteId {
 	GetPlayerInventory = "GetPlayerInventory",
 	OnPlayerInventoryUpdated = "OnPlayerInventoryUpdated",
 }
+export default RemoteId;
 ```
 
 Then you can retrieve or create the remotes like such:
